@@ -52,9 +52,9 @@
 
     <nav>
         <a href="<?= base_url('/') ?>">Home</a> |
-        <a href="<?= base_url('/about') ?>">About</a> |
-        <a href="<?= base_url('/customers') ?>">Customers</a> |
-        <a href="<?= base_url('/users') ?>">Users</a>
+        <a href="<?= base_url('/index.php/about') ?>">About</a> |
+        <a href="<?= base_url('/index.php/customers') ?>">Customers</a> |
+        <a href="<?= base_url('/index.php/users') ?>">Users</a>
     </nav>
 
 <div class="container">
