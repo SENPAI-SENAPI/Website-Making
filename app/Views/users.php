@@ -1,15 +1,20 @@
 <?php
 /** @var array $users */
 ?>
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>User Accounts</title>
 
     <style>
+
         body {
             font-family: Arial, sans-serif;
             margin: 0;
@@ -40,7 +45,8 @@
             box-shadow: 0 3px 10px rgba(0,0,0,0.1);
         }
 
-        th, td {
+        th,
+        td {
             padding: 15px;
             border-bottom: 1px solid #ddd;
             text-align: left;
@@ -54,49 +60,76 @@
         tr:hover {
             background: #f1f1f1;
         }
+
     </style>
+
 </head>
 
 <body>
 
     <nav>
+
         <a href="<?= base_url('/') ?>">Home</a> |
+
         <a href="<?= base_url('/about') ?>">About</a> |
+
         <a href="<?= base_url('/customers') ?>">Customers</a> |
+
         <a href="<?= base_url('/users') ?>">Users</a>
+
     </nav>
 
-<div class="container">
 
-    <h1>User Accounts</h1>
+    <div class="container">
 
-    <table>
+        <h1>User Accounts</h1>
 
-        <thead>
-            <tr>
-                <th>Username</th>
-                <th>Full Name</th>
-                <th>Role</th>
-            </tr>
-        </thead>
 
-        <tbody>
+        <table>
 
-            <?php foreach ($users as $user): ?>
+            <thead>
 
                 <tr>
-                    <td><?= $user['username'] ?></td>
-                    <td><?= $user['full_name'] ?></td>
-                    <td><?= $user['role'] ?></td>
+
+                    <th>Username</th>
+
+                    <th>Full Name</th>
+
+                    <th>Created At</th>
+
                 </tr>
 
-            <?php endforeach; ?>
+            </thead>
 
-        </tbody>
 
-    </table>
+            <tbody>
 
-</div>
+                <?php foreach ($users as $user): ?>
+
+                    <tr>
+
+                        <td>
+                            <?= esc($user['username']) ?>
+                        </td>
+
+                        <td>
+                            <?= esc($user['full_name']) ?>
+                        </td>
+
+                        <td>
+                            <?= esc($user['created_at']) ?>
+                        </td>
+
+                    </tr>
+
+                <?php endforeach; ?>
+
+            </tbody>
+
+        </table>
+
+    </div>
 
 </body>
+
 </html>
