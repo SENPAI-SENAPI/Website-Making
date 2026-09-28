@@ -13,14 +13,4 @@ class Pages extends BaseController
     {
         return view('about');
     }
-
-     public function customers()
-    {
-        return view('customers');
-    }
-
-     public function users()
-    {
-        return view('users');
-    }
 }
